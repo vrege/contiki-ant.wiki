@@ -15,4 +15,4 @@ Fork and contribute...
 Drop me a mail at vrege2012[AT]gmail[DOT]com in case you are facing any issues!
 
 _**Recommended Citation**_ (if you are using contiki-ant in research work to be published):  
-Vishwesh Rege, "Design and Implementation of an Antenna Model for the Cooja simulator", in Proceedings of the 3rd IEEE International Conference on Electronics and Communication Systems, ICECS'16.
+Vishwesh Rege, "Design and Implementation of an Antenna Model for the Cooja simulator", in Proceedings of the 3rd IEEE International Conference on Electronics and Communication Systems, ICECS'16. [[PDF](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnx2aXNod2VzaHJlZ2V8Z3g6ZjYyMzU1MTZlZTI2NDQ)]
